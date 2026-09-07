@@ -32,6 +32,8 @@ export const LANG = {
         "React Language Switcher is a lightweight React hook and component designed to simplify adding language switching to React applications. It allows developers to quickly implement multilingual support, save users' language preferences, and switch between multiple languages without the complexity of a full internationalization library.",
       diabEase:
         "An app for people with diabetes that helps track health indicators, nutrition, and physical activity, receive reminders, and identify potentially dangerous changes. It also enables communication with a doctor for more effective health monitoring.",
+      minimalImageworks:
+        "Telegram bot for everyday image editing and generation. Choose a command, send a photo, and follow the guided steps. The bot processes the image with Pillow and returns the result directly in the chat.",
     },
   },
   RU: {
@@ -67,6 +69,8 @@ export const LANG = {
         "Лёгкий React-хук и компонент, которые помогают быстро добавить поддержку нескольких языков в React-приложения. Он позволяет сохранять выбранный язык пользователя и переключаться между языками без необходимости использовать большие и сложные библиотеки для локализации.",
       diabEase:
         "Приложение для людей с диабетом, которое помогает отслеживать показатели здоровья, питание и физическую активность, получать напоминания и замечать потенциально опасные изменения. Также приложение позволяет поддерживать связь с врачом для более эффективного контроля состояния.",
+      minimalImageworks:
+        "Telegram-бот для повседневной работы с изображениями. Выберите нужную команду, отправьте фото и следуйте пошаговым инструкциям. Бот обработает изображение с помощью Pillow и сразу вернёт результат в чат.",
     },
   },
 };

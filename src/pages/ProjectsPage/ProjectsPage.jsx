@@ -14,6 +14,7 @@ import WeatherNowKg from "./covers/WeatherNowKg.png";
 import Academap from "./covers/Academap.png";
 import ReactLanguageSwitcher from "./covers/ReactLanguageSwitcher.png";
 import DiabEase from "./covers/diabease.png";
+import MinimalImageworks from "./covers/MinimalImageworks.png";
 
 function ProjectsPage() {
   const [language, setLanguage] = useLanguage();
@@ -45,6 +46,15 @@ function ProjectsPage() {
       roles: ["teamLead", "frontend"],
       description: lang.pdesc.academap,
       github: "https://github.com/aidartheklutz/academap#screenshots",
+    },
+    {
+      title: "Minimal Imageworks",
+      image: MinimalImageworks,
+      alt: "Minimal Imageworks cover",
+      roles: ["soleDeveloper"],
+      description: lang.pdesc.minimalImageworks,
+      open: "https://t.me/imgworks_bot",
+      github: "https://github.com/aidartheklutz/minimal-imageworks",
     },
     {
       title: "React Language Switcher",
