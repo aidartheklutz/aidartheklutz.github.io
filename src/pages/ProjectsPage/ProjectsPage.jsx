@@ -22,15 +22,6 @@ function ProjectsPage() {
 
   const projects = [
     {
-      title: "Active Recaller",
-      image: ActiveRecaller,
-      alt: "Active Recaller cover",
-      roles: ["soleDeveloper"],
-      description: lang.pdesc.activeRecaller,
-      github: "https://github.com/aidartheklutz/active-recaller",
-      open: "https://activerecaller.vercel.app",
-    },
-    {
       title: "TSITools",
       image: TSITools,
       alt: "TSITools cover",
@@ -57,6 +48,15 @@ function ProjectsPage() {
       github: "https://github.com/aidartheklutz/minimal-imageworks",
     },
     {
+      title: "DiabEase",
+      image: DiabEase,
+      alt: "DiabEase cover",
+      roles: ["teamMember", "mobile", "design"],
+      description: lang.pdesc.diabEase,
+      github: "https://github.com/irfadox/DiabEase",
+      open: "https://diabease.vercel.app/",
+    },
+    {
       title: "React Language Switcher",
       image: ReactLanguageSwitcher,
       alt: "ReactLanguageSwitcher cover",
@@ -64,13 +64,15 @@ function ProjectsPage() {
       description: lang.pdesc.reactLanguageSwitcher,
       github: "https://github.com/aidartheklutz/react-language-switcher",
     },
+
     {
-      title: "DiabEase",
-      image: DiabEase,
-      alt: "DiabEase cover",
-      roles: ["teamMember", "mobile", "design"],
-      description: lang.pdesc.diabEase,
-      github: "https://github.com/irfadox/DiabEase",
+      title: "Active Recaller",
+      image: ActiveRecaller,
+      alt: "Active Recaller cover",
+      roles: ["soleDeveloper"],
+      description: lang.pdesc.activeRecaller,
+      github: "https://github.com/aidartheklutz/active-recaller",
+      open: "https://activerecaller.vercel.app",
     },
     {
       title: "MemoMate",
