@@ -64,16 +64,6 @@ function ProjectsPage() {
       description: lang.pdesc.reactLanguageSwitcher,
       github: "https://github.com/aidartheklutz/react-language-switcher",
     },
-
-    {
-      title: "Active Recaller",
-      image: ActiveRecaller,
-      alt: "Active Recaller cover",
-      roles: ["soleDeveloper"],
-      description: lang.pdesc.activeRecaller,
-      github: "https://github.com/aidartheklutz/active-recaller",
-      open: "https://activerecaller.vercel.app",
-    },
     {
       title: "MemoMate",
       image: MemoMate,
