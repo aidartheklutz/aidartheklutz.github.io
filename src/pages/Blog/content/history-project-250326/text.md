@@ -1,6 +1,6 @@
 I love history! Ever since middle school, when history classes had finally appeared in the curriculum, me and history have been been inseparable pals. Of course, I am definitely not like those "history nerds" you could find on internet forums or social media websites that argue about which WWII general contributed the most to the western front and make TikTok edits of Napoleon while having every single major date memorized in their little mind palace, but I still think I do have a great knowledge base of various historic events.
 
-That said, recently our history teacher at the Technical School of Innovation, [N. Soulier](https://www.linkedin.com/in/061ab51b3/), assigned us a big research project, in which we had to analyze at least two primary sources and secondary sources. We were given around two weeks to complete it and in this post I am going to share how this exciting assignment went for me.
+That said, recently our history teacher at the Technical School of Innovation assigned us a big research project, in which we had to analyze at least two primary sources and secondary sources. We were given around two weeks to complete it and in this post I am going to share how this exciting assignment went for me.
 
 ## Context
 
