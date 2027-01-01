@@ -35,6 +35,8 @@ export const LANG = {
 				"An app for people with diabetes that helps track health indicators, nutrition, and physical activity, receive reminders, and identify potentially dangerous changes. It also enables communication with a doctor for more effective health monitoring.",
 			minimalImageworks:
 				"Telegram bot for everyday image editing and generation. Choose a command, send a photo, and follow the guided steps. The bot processes the image with Pillow and returns the result directly in the chat.",
+			blockMeTwin:
+				"Block Me, Twin is an Android app that helps you manage the time you spend on your phone. You can group apps into folders and set rules for when and how long you can use them. For example, you can give social media apps a shared daily limit, block games during study hours, unlock certain apps after spending time in a reading app, or require a break between YouTube sessions. Each folder has its own enforcement settings, so you can decide how strict its rules should be.",
 		},
 	},
 	RU: {
@@ -73,6 +75,8 @@ export const LANG = {
 				"Приложение для людей с диабетом, которое помогает отслеживать показатели здоровья, питание и физическую активность, получать напоминания и замечать потенциально опасные изменения. Также приложение позволяет поддерживать связь с врачом для более эффективного контроля состояния.",
 			minimalImageworks:
 				"Telegram-бот для повседневной работы с изображениями. Выберите нужную команду, отправьте фото и следуйте пошаговым инструкциям. Бот обработает изображение с помощью Pillow и сразу вернёт результат в чат.",
+			blockMeTwin:
+				"Block Me, Twin помогает контролировать, сколько времени вы проводите в приложениях на Android. Объединяйте приложения в папки и настраивайте ограничения для каждой из них. Например, можно задать общий дневной лимит для соцсетей, заблокировать игры на время учёбы, открывать доступ к соцсетям только после чтения в выбранном приложении или делать обязательные перерывы между заходами на YouTube. Вы сами решаете, насколько строгими будут правила в каждой папке.",
 		},
 	},
 };

@@ -16,12 +16,21 @@ import Academap from "./covers/Academap.png";
 import ReactLanguageSwitcher from "./covers/ReactLanguageSwitcher.png";
 import DiabEase from "./covers/diabease.png";
 import MinimalImageworks from "./covers/MinimalImageworks.png";
+import BlockMeTwin from "./covers/BlockMeTwin.png";
 
 function ProjectsPage() {
 	const [language, setLanguage] = useLanguage();
 	const lang = LANG[language];
 
 	const projects = [
+		{
+			title: "Block Me, Twin",
+			image: BlockMeTwin,
+			alt: "Block Me, Twin cover",
+			roles: ["soleDeveloper"],
+			description: lang.pdesc.blockMeTwin,
+			github: "https://github.com/aidartheklutz/BlockMeTwin",
+		},
 		{
 			title: "TSITools",
 			image: TSITools,
